@@ -1,8 +1,9 @@
 {
   "name": "wanime",
-  "description": "Repo ekstensi pribadi",
+  "iconUrl": "https://github.com/GrafVond.png",
+  "description": "Repo ekstensi CloudStream pribadi",
   "manifestVersion": 1,
   "pluginLists": [
-    "https://raw.githubusercontent.com/GrafVond/wanime/main/plugins.json"
+    "https://raw.githubusercontent.com/GrafVond/wanime/builds/plugins.json"
   ]
 }
