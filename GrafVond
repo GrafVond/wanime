@@ -1,0 +1,8 @@
+{
+  "name": "Repoku",
+  "description": "Repo ekstensi pribadi",
+  "manifestVersion": 1,
+  "pluginLists": [
+    "https://raw.githubusercontent.com/GrafVond/wanime/main/plugins.json"
+  ]
+}
